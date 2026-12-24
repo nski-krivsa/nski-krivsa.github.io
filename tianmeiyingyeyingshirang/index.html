@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美影业影视_天美影业电影出品_天美影业在线影视</title>
+<meta name="description" content="天美影业影视品牌官网，聚焦天美影业电影出品、剧集制作与在线影视内容，提供天美影业作品年表、幕后团队、资讯与观影指南。">
+<meta name="keywords" content="天美影业影视,天美影业电影出品,天美影业在线影视">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.tianmeiyingye.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "天美影业影视",
+  "alternateName": "天美影业",
+  "url": "https://www.tianmeiyingye.example/",
+  "logo": "https://www.tianmeiyingye.example/logo.svg",
+  "description": "天美影业影视是一家专注电影出品、剧集制作与在线影视发行的一体化影视品牌，持续输出高完成度的光影作品。",
+  "foundingDate": "2014-06-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海",
+    "streetAddress": "徐汇区龙腾大道·天美影视中心"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-21-5565-2026",
+    "contactType": "品牌与商务合作",
+    "availableLanguage": ["zh-CN"]
+  },
+  "sameAs": [
+    "https://www.tianmeiyingye.example/weibo",
+    "https://www.tianmeiyingye.example/douyin"
+  ]
+}
+</script>
+<style>
+  :root{
+    --navy:#1b2a4a;
+    --navy-2:#25365c;
+    --indigo:#3d5a9a;
+    --accent:#e0a458;
+    --accent-2:#c9862f;
+    --bg:#f5f7fb;
+    --bg-soft:#eaeff7;
+    --card:#ffffff;
+    --ink:#1a2030;
+    --ink-2:#49546e;
+    --line:#d9e1ee;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(27,42,74,.10);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{margin:0;padding:0;list-style:none}
+  button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(100% - 2rem, var(--maxw));margin-inline:auto}
+  .section{padding:4.5rem 0}
+  .section-head{max-width:44rem;margin-bottom:2.2rem}
+  .eyebrow{
+    display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--indigo);font-weight:700;margin-bottom:.6rem;
+  }
+  h1,h2,h3{line-height:1.3;margin:0 0 .7rem;letter-spacing:.01em}
+  h2{font-size:clamp(1.5rem,3.2vw,2.15rem)}
+  h3{font-size:clamp(1.05rem,2vw,1.28rem)}
+  .lead{color:var(--ink-2);font-size:1.02rem}
+
+  /* Header */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(27,42,74,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .nav-bar{
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    padding:.75rem 0;color:#eef2fa;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;
+    letter-spacing:.04em;
+  }
+  .logo-mark{
+    width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--accent),#8b5fbf);
+    display:grid;place-items:center;color:#15203a;font-size:.95rem;font-weight:900;
+  }
+  .nav-toggle{
+    display:none;width:2.5rem;height:2.5rem;border-radius:10px;
+    border:1px solid rgba(255,255,255,.25);
+    align-items:center;justify-content:center;
+  }
+  .nav-toggle span{display:block;width:1.1rem;height:2px;background:#fff;position:relative}
+  .nav-toggle span::before,.nav-toggle span::after{
+    content:"";position:absolute;left:0;width:1.1rem;height:2px;background:#fff;
+  }
+  .nav-toggle span::before{top:-6px}
+  .nav-toggle span::after{top:6px}
+  .nav-links{display:flex;align-items:center;gap:.35rem}
+  .nav-links a{
+    padding:.5rem .85rem;border-radius:999px;font-size:.94rem;color:#dfe6f5;
+    transition:background .2s ease,color .2s ease;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:rgba(224,164,88,.18);color:#ffd79a}
+  .nav-links a.active{background:rgba(255,255,255,.12);color:#fff}
+
+  /* Hero */
+  .hero{
+    position:relative;color:#eef2fa;overflow:hidden;
+    background:
+      radial-gradient(1200px 520px at 85% -10%, rgba(224,164,88,.28), transparent 62%),
+      radial-gradient(900px 480px at 5% 110%, rgba(61,90,154,.55), transparent 60%),
+      linear-gradient(160deg,#16233e 0%,#1b2a4a 55%,#243a63 100%);
+    padding:4.6rem 0 3.6rem;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(1.9rem,4.6vw,3rem);margin-bottom:1rem;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p{color:#c9d5ec;font-size:1.03rem;max-width:34rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;
+    padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+    transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#17233c}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,164,88,.35)}
+  .btn-ghost{border:1px solid rgba(255,255,255,.35);color:#eef2fa}
+  .btn-ghost:hover{background:rgba(255,255,255,.10);transform:translateY(-2px)}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+    border-top:1px solid rgba(255,255,255,.14);padding-top:1.4rem;
+  }
+  .hero-stats b{display:block;font-size:1.55rem;color:#fff}
+  .hero-stats span{font-size:.85rem;color:#a9b9d6}
+  .hero-art{
+    border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.16);
+    box-shadow:0 24px 60px rgba(8,14,28,.5);
+  }
+
+  /* Reel cards */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .card{
+    background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c4d2e8}
+  .card figure{margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--bg-soft)}
+  .card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover figure img{transform:scale(1.06)}
+  .card .badge{
+    position:absolute;top:.8rem;left:.8rem;background:rgba(27,42,74,.86);color:#ffd79a;
+    font-size:.74rem;padding:.28rem .7rem;border-radius:999px;letter-spacing:.05em;
+  }
+  .card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+  .card-body p{color:var(--ink-2);font-size:.94rem;margin:.35rem 0 1rem}
+  .card-meta{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-top:auto;font-size:.86rem;color:var(--ink-2)}
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.4rem;padding:.38rem .85rem;border-radius:999px;
+    border:1px solid var(--line);background:#fbfcfe;font-size:.85rem;color:var(--ink-2);
+    transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent-2)}
+  .like-btn[aria-pressed="true"]{background:#fff2dd;border-color:var(--accent);color:#a1691e;transform:scale(1.03)}
+
+  /* Filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+  .chip{
+    padding:.45rem 1.05rem;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:.88rem;color:var(--ink-2);
+    transition:all .2s ease;
+  }
+  .chip:hover{border-color:var(--indigo);color:var(--indigo)}
+  .chip[aria-pressed="true"]{background:var(--navy);color:#ffe2b3;border-color:var(--navy);font-weight:700}
+  .search-box{
+    margin-left:auto;display:flex;align-items:center;gap:.5rem;
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;
+    min-width:16rem;flex:1 1 16rem;max-width:22rem;
+  }
+  .search-box input{
+    border:none;outline:none;flex:1;font-size:.9rem;background:transparent;color:var(--ink);
+    min-width:0;
+  }
+  .search-box button{font-size:.85rem;color:var(--indigo);font-weight:700}
+  .no-result{
+    display:none;padding:2.4rem 1rem;text-align:center;color:var(--ink-2);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+  .no-result.show{display:block}
+
+  /* Timeline / works */
+  .timeline{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .work-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.4rem;transition:border-color .2s ease,box-shadow .2s ease;
+  }
+  .work-item:hover{border-color:#c4d2e8;box-shadow:var(--shadow)}
+  .work-item .year{font-size:.8rem;font-weight:800;color:var(--accent-2);letter-spacing:.08em}
+  .work-item h3{margin:.35rem 0 .5rem}
+  .work-item p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+  /* About / team */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+  .about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .facts{display:grid;gap:.9rem;margin-top:1.4rem}
+  .fact{
+    display:flex;gap:.9rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:.95rem 1.1rem;
+  }
+  .fact b{display:block;font-size:1rem}
+  .fact span{font-size:.9rem;color:var(--ink-2)}
+  .fact .dot{
+    width:.65rem;height:.65rem;border-radius:50%;margin-top:.55rem;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--accent),var(--indigo));
+  }
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.8rem;max-width:56rem}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-q{
+    width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    padding:1rem 1.2rem;font-weight:700;text-align:left;font-size:1rem;
+  }
+  .faq-q:hover{background:#f7f9fd}
+  .faq-q .sign{color:var(--accent-2);font-size:1.2rem;transition:transform .25s ease;flex:0 0 auto}
+  .faq-item.open .sign{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+  .faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+  .faq-item.open .faq-a{max-height:20rem}
+
+  /* CTA / news */
+  .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .news{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+    display:flex;flex-direction:column;gap:.55rem;transition:box-shadow .2s ease,border-color .2s ease;
+  }
+  .news:hover{box-shadow:var(--shadow);border-color:#c4d2e8}
+  .news time{font-size:.8rem;color:var(--indigo);font-weight:700;letter-spacing:.05em}
+  .news p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+  .cta-band{
+    background:linear-gradient(135deg,var(--navy),#33477a);
+    color:#eef2fa;border-radius:var(--radius);
+    padding:2.6rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+    box-shadow:var(--shadow);
+  }
+  .cta-band h2{color:#fff}
+  .cta-band p{color:#c1cfe8;margin-bottom:1.1rem}
+  .cta-actions{display:flex;flex-direction:column;gap:.65rem}
+  .inline-toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+    background:var(--navy);color:#ffe2b3;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;box-shadow:0 14px 34px rgba(10,18,34,.35);
+    opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:90;
+  }
+  .inline-toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* Footer */
+  .site-footer{background:#141f36;color:#b7c4dc;padding:3rem 0 1.6rem;margin-top:2rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+  .site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+  .site-footer a:hover{color:#ffd79a}
+  .site-footer li{margin-bottom:.45rem;font-size:.92rem}
+  .footer-bottom{
+    margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.85rem;
+  }
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    background:var(--navy);color:#ffd79a;display:grid;place-items:center;font-size:1.1rem;
+    box-shadow:0 12px 28px rgba(15,25,45,.35);opacity:0;pointer-events:none;
+    transition:opacity .25s ease,transform .25s ease;z-index:80;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{transform:translateY(-3px)}
+
+  /* Reveal animation */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+    html{scroll-behavior:auto}
+  }
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem}
+    .hero-art{order:-1}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .news-grid{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .cta-band{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .section{padding:3.2rem 0}
+    .nav-toggle{display:flex}
+    .nav-links{
+      position:absolute;top:100%;left:0;right:0;
+      flex-direction:column;align-items:stretch;gap:0;
+      background:#1b2a4a;border-top:1px solid rgba(255,255,255,.1);
+      padding:.5rem 1rem 1rem;display:none;
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.75rem .6rem;border-radius:10px}
+    .grid-3,.news-grid,.timeline,.about-grid{grid-template-columns:1fr}
+    .search-box{margin-left:0;max-width:none;width:100%}
+    .hero-stats{grid-template-columns:1fr;gap:.7rem}
+    .hero{padding:3rem 0 2.4rem}
+    .footer-grid{grid-template-columns:1fr}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="天美影业影视 首页">
+      <span class="logo-mark" aria-hidden="true">天</span>天美影业影视
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#works" class="active">代表作品</a></li>
+        <li><a href="#filter">片库筛选</a></li>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">商务合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">TIANMEI PICTURES · 光影第十二年</span>
+        <h1 id="hero-title">天美影业影视，让好故事<em>被看见</em></h1>
+        <p>天美影业影视以电影出品为核心，延伸到剧集制作、后期视效与在线影视发行。从剧本孵化到银幕呈现，我们把每一部天美影业电影出品都当作一次对观众信任的兑现。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看代表作品</a>
+          <a class="btn btn-ghost" href="#about">了解创作团队</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>58</b><span>已上映影视作品</span></div>
+          <div><b>216</b><span>签约主创与演员</span></div>
+          <div><b>9.2 亿</b><span>累计院线观影人次</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70"
+             alt="天美影业影视制作团队在摄影棚内调试电影摄影机的拍摄现场" width="1000" height="667" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">精选片单</span>
+        <h2 id="works-title">天美影业电影出品代表作</h2>
+        <p class="lead">以下作品均由天美影业影视主导开发与出品，覆盖都市剧情、现实主义、类型悬疑与动画电影四类方向。点击喜欢，记录你看过的天美影业影片。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70"
+                 alt="天美影业出品的现实主义电影《长街微光》城市夜景剧照" width="900" height="563" loading="lazy">
+            <span class="badge">现实主义</span>
+          </figure>
+          <div class="card-body">
+            <h3>长街微光</h3>
+            <p>讲述老街改造中普通家庭的抉择，天美影业影视以克制镜头还原城市褶皱里的人情温度。</p>
+            <div class="card-meta">
+              <span>2024 · 院线片</span>
+              <button class="like-btn" data-like aria-pressed="false">♥ <span class="num">1286</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=900&q=70"
+                 alt="天美影业悬疑电影《雾中航线》码头雾气中的拍摄花絮" width="900" height="563" loading="lazy">
+            <span class="badge">类型悬疑</span>
+          </figure>
+          <div class="card-body">
+            <h3>雾中航线</h3>
+            <p>一艘货轮的失踪牵出三年前的旧案，天美影业影视用双层时间线结构完成类型片突破。</p>
+            <div class="card-meta">
+              <span>2025 · 院线片</span>
+              <button class="like-btn" data-like aria-pressed="false">♥ <span class="num">934</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70"
+                 alt="天美影业都市剧集《春分之后》主演在片场的情绪戏排练" width="900" height="563" loading="lazy">
+            <span class="badge">都市剧集</span>
+          </figure>
+          <div class="card-body">
+            <h3>春分之后</h3>
+            <p>天美影业影视出品的二十四集都市家庭剧，以四季迁徙结构描摹两代人的和解之路。</p>
+            <div class="card-meta">
+              <span>2025 · 剧集</span>
+              <button class="like-btn" data-like aria-pressed="false">♥ <span class="num">747</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70"
+                 alt="天美影业动画电影《星野邮差》的手绘角色设定与色稿展示" width="900" height="563" loading="lazy">
+            <span class="badge">动画电影</span>
+          </figure>
+          <div class="card-body">
+            <h3>星野邮差</h3>
+            <p>天美影业影视动画组历时三年打造，把一封迟到的信送往星辰尽头，适合全家共赏。</p>
+            <div class="card-meta">
+              <span>2023 · 院线片</span>
+              <button class="like-btn" data-like aria-pressed="false">♥ <span class="num">1102</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="filter" style="background:linear-gradient(180deg,var(--bg-soft),var(--bg))">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">在线影视片库</span>
+        <h2>按题材与关键词检索天美影业在线影视</h2>
+        <p class="lead">天美影业在线影视片库支持题材标签与关键词双重筛选，帮助观众快速定位想看的内容。选择标签或输入片名，页面会即时给出匹配结果。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="现实" aria-pressed="false">现实主义</button>
+        <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-tag="都市" aria-pressed="false">都市剧集</button>
+        <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-tag="纪录" aria-pressed="false">纪录</button>
+        <div class="search-box">
+          <input type="search" id="filmSearch" placeholder="输入片名或关键词，如：雾中" aria-label="搜索天美影业影片">
+          <button type="button" id="clearSearch">清空</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="filmList">
+        <article class="card reveal" data-tags="现实">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70"
+                 alt="天美影业现实主义影片《长街微光》中阳光穿过旧巷的剧照" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>长街微光</h3>
+            <p>现实题材 · 118 分钟 · 2024</p>
+          </div>
+        </article>
+        <article class="card reveal" data-tags="悬疑">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70"
+                 alt="天美影业悬疑片《雾中航线》在夜雨码头拍摄的剧照" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>雾中航线</h3>
+            <p>类型悬疑 · 126 分钟 · 2025</p>
+          </div>
+        </article>
+        <article class="card reveal" data-tags="都市">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=70"
+                 alt="天美影业都市剧集《春分之后》在客厅场景中的对戏画面" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>春分之后</h3>
+            <p>都市剧集 · 24 集 · 2025</p>
+          </div>
+        </article>
+        <article class="card reveal" data-tags="动画">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=800&q=70"
+                 alt="天美影业动画电影《星野邮差》手绘星空与邮差角色画面" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>星野邮差</h3>
+            <p>动画电影 · 96 分钟 · 2023</p>
+          </div>
+        </article>
+        <article class="card reveal" data-tags="纪录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70"
+                 alt="天美影业纪录电影《胶片之后》拍摄老放映机的特写" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>胶片之后</h3>
+            <p>纪录电影 · 88 分钟 · 2022</p>
+          </div>
+        </article>
+        <article class="card reveal" data-tags="悬疑 都市">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70"
+                 alt="天美影业都市悬疑剧《夜班电台》演播室录制场景" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>夜班电台</h3>
+            <p>都市悬疑 · 16 集 · 2026</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有匹配到相关影片，试试更换题材标签或简化关键词。</p>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-media reveal">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70"
+               alt="天美影业影视主创团队在后期调色室内审看影片画面" width="900" height="600" loading="lazy">
+        </div>
+        <div class="reveal">
+          <span class="eyebrow">品牌故事</span>
+          <h2 id="about-title">十二年的天美影业影视</h2>
+          <p class="lead">天美影业影视成立于 2014 年，总部设于上海徐汇滨江。我们坚持「先立剧本、再谈预算」的开发顺序，把创作主动权交给导演与编剧，让天美影业电影出品保持统一而可辨的质感标准。</p>
+          <div class="facts">
+            <div class="fact"><span class="dot" aria-hidden="true"></span><div><b>全流程自制体系</b><span>剧本孵化、拍摄制作、后期视效与调色、宣发与在线发行由天美影业影视内部团队贯通完成。</span></div></div>
+            <div class="fact"><span class="dot" aria-hidden="true"></span><div><b>新锐导演扶持计划</b><span>每年投入固定额度扶持三位青年导演首作，已陆续推出五部天美影业影片长片。</span></div></div>
+            <div class="fact"><span class="dot" aria-hidden="true"></span><div><b>技术标准先行</b><span>纪录片与类型片均采用统一 DCI 色彩管线，为天美影业在线影视的多端播放提供一致的观感。</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">影视资讯</span>
+        <h2>天美影业影视近期动态</h2>
+        <p class="lead">关于项目开机、节展入围与在线影视上线的第一手消息，均在此更新。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news reveal">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>都市悬疑剧《夜班电台》杀青</h3>
+          <p>该剧由天美影业影视出品，全剧十六集已进入后期，预计 2027 年春季登陆天美影业在线影视平台。</p>
+        </article>
+        <article class="news reveal">
+          <time datetime="2026-09-16">2026 年 9 月 16 日</time>
+          <h3>《雾中航线》入围亚洲类型片展映单元</h3>
+          <p>天美影业电影出品《雾中航线》凭双线叙事结构获得展映单元提名，导演组已确认出席映后交流。</p>
+        </article>
+        <article class="news reveal">
+          <time datetime="2026-07-05">2026 年 7 月 5 日</time>
+          <h3>天美影业影视启动青年导演第四季征案</h3>
+          <p>面向全国开放长片项目投递，入选项目将获得完整的开发期资源与后期技术支持。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于天美影业影视的观众提问</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美影业影视主要做什么类型的作品？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>天美影业影视以现实主义剧情片与类型悬疑为主力，同时保留都市剧集与动画电影两条长期线。各类项目的共同点是剧本完成度高、制作周期稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美影业在线影视的片库多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>新品上线通常跟随院线下映或剧集完结节奏，每月月初与月中各更新一批，片库分类标签同步维护，方便观众按题材检索。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向天美影业影视投递剧本或合作方案？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可点击页面底部的合作入口提交项目概要，我们的开发部门会在十个工作日内回复，符合条件的项目会安排一次完整的故事沟通会。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美影业电影出品的作品可以在哪里看到？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>院线作品在公映期内于影院放映，随后陆续上线天美影业在线影视及合作平台，剧集项目与网络平台同步上线。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2>成为天美影业影视的长期伙伴</h2>
+          <p>无论是品牌联合出品、拍摄场地合作，还是剧本投递与故事顾问，我们都欢迎深度交流。你可以把方案摘要分享给开发部门，也可以直接复制本页链接与同事共同审阅。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#contact" id="contactBtn">提交合作意向</a>
+          <button class="btn btn-ghost" id="copyLink" style="border-color:rgba(255,255,255,.4)">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>天美影业影视</h3>
+        <p style="font-size:.92rem">专注电影出品、剧集制作与在线影视发行的一体化影视品牌。天美影业影视坚持内容先行，用稳定的制作标准回应观众期待。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#filter">片库筛选</a></li>
+          <li><a href="#about">品牌故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观众服务</h3>
+        <ul>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">商务合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>上海徐汇滨江·天美影视中心</li>
+          <li>电话：021-5565-2026</li>
+          <li>邮箱：hello@tianmeiyingye.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2014–2026 天美影业影视 版权所有</span>
+      <span>天美影业电影出品 · 天美影业在线影视</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="inline-toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(numEl.textContent, 10) || 0;
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        numEl.textContent = count - 1;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        numEl.textContent = count + 1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已记录你喜欢这部天美影业影片');
+      }
+    });
+  });
+
+  /* ---------- 片库标签筛选 + 关键词搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var filmCads = Array.prototype.slice.call(document.querySelectorAll('#filmList .card'));
+  var searchInput = document.getElementById('filmSearch');
+  var clearBtn = document.getElementById('clearSearch');
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    filmCads.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var title = (card.querySelector('h3') ? card.querySelector('h3').textContent : '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1 || title.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+  document.getElementById('filmList').addEventListener('keydown', function(e){
+    if(e.key === 'Enter' && searchInput.value.trim()){
+      showToast('已按关键词「' + searchInput.value.trim() + '」筛选');
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 合作意向 ---------- */
+  document.getElementById('contactBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    showToast('已收到合作意向，开发部门将尽快与您联系');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 滚动显现 ---------- */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['works','filter','about','news','faq','contact'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+
+  if('IntersectionObserver' in window){
+    var navIo = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ navIo.observe(s); });
+  }
+})();
+</script>
+
+</body>
+</html>
